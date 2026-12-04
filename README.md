@@ -7,17 +7,17 @@ Sistema simples de perguntas e respostas feito em Java, com o tema do jogo Monst
 Autor
 Aluno: Emanuel Dias Correa
 Faculdade: UNIFAN
-Professor: NOME DO PROFESSOR
-O que o sistema faz
-Cria uma lista com 15 perguntas (objetos da classe Questao).
+Professor: Brenno Pimenta
+O que o sistema faz:
+ele cria uma lista com 15 perguntas.
 Mostra cada pergunta com as alternativas A, B, C e D.
 Lê a resposta do jogador e diz se acertou ou errou.
-No final, mostra:
-a quantidade de acertos;
-a porcentagem de acertos, com 2 casas decimais;
-uma mensagem de acordo com o desempenho;
+No final ele mostra:
+a quantidade de acertos
+a porcentagem de acertos, com 2 casas decimais,
+a mensagem de acordo com o desempenho e 
 uma mensagem de agradecimento pela participação.
-Temas das perguntas
+# Temas das perguntas:
 
 As perguntas explicam o básico do jogo para quem nunca jogou:
 
@@ -29,7 +29,7 @@ itens;
 bases (vilas) dos jogos.
 Estrutura do código
 
-O projeto tem um arquivo, Main.java, com 2 classes:
+O projeto tem um arquivo, Main e MH
 
 Classe	Função
 Questao	Guarda o enunciado, as quatro alternativas e a resposta correta.
@@ -84,8 +84,5 @@ Porcentagem: 86,67%
 Muito bom!
 Obrigado por participar do Quiz!
 
-Dependendo da configuração do computador, a porcentagem aparece com vírgula (86,67%) ou com ponto (86.67%).
 
-Observações
-Se o jogador digitar algo que não seja A, B, C ou D, a resposta conta como errada.
-O arquivo precisa se chamar Main.java, porque a classe pública se chama Main.
+

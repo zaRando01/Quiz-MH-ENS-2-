@@ -31,29 +31,23 @@ Estrutura do código
 
 O projeto tem um arquivo, Main e MH
 
-Classe	Função
-Questao	Guarda o enunciado, as quatro alternativas e a resposta correta.
-Main	Cria as perguntas no método criarQuestoes(), mostra o cabeçalho, faz o quiz e calcula o resultado.
-Conceitos usados
-Collections: List com ArrayList para guardar as questões.
-Repetição: for para percorrer as perguntas.
-Condicional: if / else para conferir a resposta.
-Switch: escolhe a mensagem final conforme o número de acertos.
-Formatação: printf("%.2f") para mostrar a porcentagem com 2 casas decimais.
-Como executar
+## Organização
 
-É preciso ter o JDK instalado (versão 8 ou mais nova).
+O projeto tem só duas classes. A `Questao` guarda cada pergunta, com o enunciado, as quatro alternativas e a resposta certa. A `Main` cria as 15 perguntas, faz o quiz e mostra o resultado no final.
 
-Salve o código no arquivo Main.java.
-Abra o terminal na pasta do arquivo.
-Compile:
-bash
-javac Main.java
-Execute:
-bash
-java Main
+## O que foi usado
 
-Também dá para abrir o arquivo em uma IDE (IntelliJ, VS Code ou Eclipse) e clicar em Run no método main.
+- `ArrayList` para guardar as perguntas
+- `for` para passar por cada pergunta
+- `if/else` para ver se a resposta está certa
+- `switch` para escolher a mensagem final
+- `printf` para mostrar a porcentagem com 2 casas decimais
+
+
+"Com o Java instalado, salve o código como `Main.java` 
+Também dá para abrir numa IDE e clicar em Run.
+É preciso ter o JDK instalado (versão 8 ou mais nova)."
+
 
 Como jogar
 Leia a pergunta.
@@ -68,7 +62,7 @@ Professor: NOME DO PROFESSOR
 Faculdade: UNIFAN
 ==========================================
 
-# QUIZ - MONSTER HUNTER
+ QUIZ - MONSTER HUNTER
 
 
 

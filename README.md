@@ -67,22 +67,9 @@ Aluno: Emanuel Dias Correa
 Professor: NOME DO PROFESSOR
 Faculdade: UNIFAN
 ==========================================
-QUIZ - MONSTER HUNTER
 
-1) Monster Hunter é um jogo de videogame em que você é um caçador que enfrenta monstros gigantes. Qual empresa criou esse jogo?
-A) Konami
-B) Square Enix
-C) Capcom
-D) Bandai Namco
-Resposta: c
-Acertou!
+# QUIZ - MONSTER HUNTER
 
-...
-
-Acertos: 13 de 15
-Porcentagem: 86,67%
-Muito bom!
-Obrigado por participar do Quiz!
 
 
 
